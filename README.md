@@ -4,11 +4,7 @@
 
 <img src="./docs/HKUIView.png" alt="HKUIView screenshot">
 
-<<<<<<< HEAD
-You **MUST** include this script at the end of your Podfile or the Inspectables won't work.
-=======
 <img src="./docs/cloudline.png" alt="---line---">
->>>>>>> ebf9f4624687aae66f91c647940cacd4cc9ac579
 
 ## VERSION HISTORY ##
 
@@ -159,9 +155,15 @@ Note that you might need to wait for the design time code to compile after setti
   - the 4th attribute is **Corner Radius Factor** which is a CGFloat that is used to divide the chosen length in the 2nd attribute to be set as the font size. For example, if this is set to 24 and the previous attribute is 2 = height, the font size will be set to the height of the label divided by 24. Experiment to get the desired result. This attribute is not used if the 2nd attribute is set to 5 (constant).
 
   - The 5th, 6th and 7th attributes are **Border Color**, **Border Alpha**, and **Border Width**. Which are self explanatory.
+<<<<<<< HEAD
 
 In this example the result is shown in the first figure on this page. A red border
 
+=======
+
+In this example the result is shown in the first figure on this page. A red border that is 5 pixels thick.
+
+>>>>>>> bdd0a1032c135ee09e38c737fe45ac1ada00dfa9
 3. Of course, the immediate appearance of the label might differ from the one at runtime if the label size changes.
 
 ### Programmatically ###
